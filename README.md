@@ -1,29 +1,18 @@
 # Ankith H S
 
-Final-year Computer Science & Engineering student at Malnad College of Engineering (graduating 2027), building full-stack web applications with JavaScript, React, Node.js and SQL/NoSQL databases.
+Computer Science and Engineering student at Malnad College of Engineering, graduating in 2027.
 
-**Open to:** Full-stack / software developer internships and entry-level roles (off-campus and startups).
+**Looking for:** full-stack developer internships, entry-level software developer roles and startup opportunities.
 
 ---
 
 ## About
 
-I build web applications end to end, from the React interface to the Express API and the database behind it. My main project, Karigo, is a service marketplace where customers can find and book service professionals. I'm also working on my Java and data structures fundamentals alongside web development.
+I'm learning full-stack web development with JavaScript, React, Node.js and Express, and studying how databases work with PostgreSQL and MongoDB. Alongside that, I'm working on Java, data structures and algorithms, and problem solving.
 
-## Featured Project
+I use AI tools while learning. My current focus is being able to write, debug and explain code on my own.
 
-### Karigo: Service Marketplace Platform
-
-A full-stack marketplace, inspired by Urban Company, that connects customers with local service professionals. Customers can browse services, book appointments and leave reviews, and service providers have their own workflow for managing bookings.
-
-- **Customer side:** service discovery, booking and appointment management, ratings and reviews
-- **Provider side:** separate service-provider workflow
-- **Stack:** React, Vite, Node.js, Express
-- **Status:** In active development
-
-<!-- Add before publishing: [Repository](REPO_URL) · [Live demo](DEMO_URL), plus 1-2 screenshots and the database used -->
-
-## Skills
+## Currently learning
 
 | Area | Technologies |
 | --- | --- |
