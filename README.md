@@ -16,7 +16,7 @@ I use AI tools while learning. My current focus is being able to write, debug an
 
 | Area | Technologies |
 | --- | --- |
-| Languages | JavaScript, Java |
+| Languages | JavaScript, Python |
 | Frontend | React, HTML, CSS |
 | Backend | Node.js, Express.js |
 | Databases | PostgreSQL, MongoDB |
