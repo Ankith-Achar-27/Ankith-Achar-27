@@ -2,7 +2,7 @@
 
 Computer Science and Engineering student at Malnad College of Engineering, graduating in 2027.
 
-**Looking for:** full-stack developer internships, entry-level software developer roles and startup opportunities.
+**Looking for:** Full-stack developer internships, Entry-level software developer roles and Startup opportunities.
 
 ---
 
@@ -10,7 +10,7 @@ Computer Science and Engineering student at Malnad College of Engineering, gradu
 
 I'm learning full-stack web development with JavaScript, React, Node.js and Express, and studying how databases work with PostgreSQL and MongoDB. Alongside that, I'm working on Java, data structures and algorithms, and problem solving.
 
-I use AI tools while learning. My current focus is being able to write, debug and explain code on my own.
+My current focus is being able to write, debug and explain code on my own.
 
 ## Currently learning
 
